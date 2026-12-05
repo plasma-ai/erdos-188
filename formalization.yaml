@@ -14,10 +14,10 @@ project:
     five-colorable; the upper bound is an explicit periodic disk coloring
     with kernel-checked finite certificates.
   authors:
-    - "Jacob Parish"
+    - "Plasma AI"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "Jacob Parish"
+    - "Plasma AI"
 
 classification:
   arxiv: ["math.CO", "math.MG"]
